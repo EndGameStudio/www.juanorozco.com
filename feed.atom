@@ -2,13 +2,17 @@
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en-us">
   <title>Juan Orozco</title>
   <subtitle> Wonderer and Wanderer Love spending time with my wife, kids, and pets. Staff Frontend Engineer building design systems! Photography Hobbyist Sorta put thoughts on paper in a coherent way. Latest Thoughts Learning Bazzite and Fedora Obviously, I like working with computers. Ironically, I've never really owned a high end computer. I had a Sony Vaio way back in the day that was supposed to be a great gaming... Aug 23, 2026 5:00PM One Way Out One way out. One of my favorite episodes of TV and incredibly relevant today.
-</subtitle>
+The other day, we were at a chamber dinner and the MC gave their monologue. As Ciri put it, they...
+Feb 2, 2025 5:00AM Long Term Power Outage Using a Raspberry Pi as a DNS server is not a good idea. Most computers have an internal clock, or a &quot;Real Time Clock&quot;. Pi's don't. So, say a natural disaster leads to an... Aug 24, 2023 4:53AM NCMMC North Coast Marine Mammal Center promotes conservation through rescue and rehab in Crescent City, California. Ciri donates her time there and we attend the releases of their...
+Jul 2, 2023 5:00PM Free Agent Last week, the company I worked for, Shortcut, underwent another round of layoffs.
+First of all, I had a lot of fun at Shortcut. I learned a ton. And we built some cool shit....
+May 8, 2023 3:00PM </subtitle>
   <id>https://www.juanorozco.com/</id>
   <author>
     <name>Juan Orozco</name>
     <uri>https://www.juanorozco.com/</uri>
   </author>
-  <updated>2026-08-25T00:22:11Z</updated>
+  <updated>2026-12-26T07:04:25Z</updated>
   <link rel="self" type="application/atom+xml" href="https://www.juanorozco.com/feed.atom" hreflang="en-us"/>
   <link rel="alternate" type="text/html" href="https://www.juanorozco.com/" hreflang="en-us"/>
   <entry>
@@ -128,7 +132,8 @@ sudo ostree admin pin 1
 <p>...</p>
 <p>There is one way out. Right now, the building is ours. You need to run, climb, kill! You need to help each other. You see someone who's confused, someone who is lost, you get them moving and you keep them moving until we put this place behind us.</p>
 <p>There are 5,000 of us. If we can fight half as hard as we've been working, we will be home in no time.</p>
-<p>One way out! One way out! One way out!</p></blockquote>
+<p>One way out! One way out! One way out!</p>
+</blockquote>
 <p>Aside from killing (we aren't at that stage of a rebellion, hopefully we never get to that point), everything feels like a call to us right now. Basically, engage; fight.</p>
 <p>Stop the work, stop letting others dictate terms.</p>
 <p>Someone confused or lost? Help them, teach them, encourage them, get them in the fight.</p>
@@ -1046,7 +1051,8 @@ src="https://res.cloudinary.com/deo07tbou/image/upload/dpr_auto,c_limit,h_800,f_
 <p>It is not the critic who counts; not the man who points out how the strong man stumbles, or where the doer of deeds could have done them better. The credit belongs to the man who is actually in the arena, whose face is marred by dust and sweat and blood; who strives valiantly; who errs, who comes short again and again, because there is no effort without error and shortcoming; but who does actually strive to do the deeds; who knows great enthusiasms, the great devotions; who spends himself in a worthy cause; who at the best knows in the end the triumph of high achievement, and who at the worst, if he fails, at least fails while daring greatly, so that his place shall never be with those cold and timid souls who neither know victory nor defeat.</p>
 <ul>
 <li>Theodore Roosevelt</li>
-</ul></blockquote>
+</ul>
+</blockquote>
 <p>I talk about this with friends and family quite a lot. Especially my kids. My daughter loves art and draws and doodles constantly. I asked her to publish her work once, but she was afraid to be judged harshly.</p>
 <p>It is hard to do the work, to make mistakes, to make poor decisions and then be judged by those who do not know your fight.</p>
 <p>I tell my daughter not to take judgment personally, these people aren’t in the arena with her. I don’t put unrealistic expectations on her or push her to do anything that doesn't fall within her passions, but at the same time, I try to challenge her and everyone’s ability to value their decisions. Bad or good, poor or beneficial - it doesn't matter because they are decisions we made in the arena. <strong>And they are ours alone.</strong></p>
@@ -1092,7 +1098,8 @@ src="https://res.cloudinary.com/deo07tbou/image/upload/dpr_auto,c_limit,h_800,f_
 <h3 id="the-perils-of-releasing-often">The Perils of Releasing Often</h3>
 <p>&quot;Releasing often&quot; can be dangerous. It requires discipline from the team at every level - from users to managers and beyond. These days, the term &quot;releasing often&quot; seems to come more often from business managers than engineering managers and serves as a buzzword to convince stakeholders that the team can, and will, deliver value incredibly fast. That isn't fair to the people in the trenches. Often because engineering teams are understaffed and middle managers are forced to overpromise on deliverables to director level folk.</p>
 <blockquote>
-<p>One could argue that the above is all just a communication break down. I agree with that, but there's more to the story than only communication. I think there's a systemic problem brewing. But that's a post for another day.</p></blockquote>
+<p>One could argue that the above is all just a communication break down. I agree with that, but there's more to the story than only communication. I think there's a systemic problem brewing. But that's a post for another day.</p>
+</blockquote>
 <p>Our fence was built by people that had the autonomy to decide timelines, research solutions, and choose the build strategies. Along with more ethical decision making in engineering, I hope to see more independence given to engineering teams. Which should result in more fair representation at the decision table.</p>
 <p>I'm not saying work should be easy, we <em>should</em> be challenged! But there is no need to sacrifice quality and humanity.</p>
 <p>Our fence isn't software. But it is <strong>really</strong> hard to CMD+Z a cemented post. Yet, we got much more beautiful <em>and</em> usable fence this time around.</p>]]></content>
@@ -1345,11 +1352,13 @@ src="https://res.cloudinary.com/deo07tbou/image/upload/dpr_auto,c_limit,h_800,f_
 <img src="https://i0.wp.com/m.creativeandflow.com/images/2017/01/four-way-test.jpg?w=580" alt="The Four-Way Test" data-recalc-dims="1" />
 <p>The image shows the <a href="http://thefourwaytest.com/history-of-the-four-way-test/">Rotary's &quot;Four Way Test&quot;</a>, printed on cement.</p>
 <blockquote>
-<p>The Four-Way Test of the things we think, say or do.</p></blockquote>
+<p>The Four-Way Test of the things we think, say or do.</p>
+</blockquote>
 <blockquote>
 <ol>
 <li>Is it the TRUTH?</li>
-</ol></blockquote>
+</ol>
+</blockquote>
 <ol start="2">
   <li>
     Is it FAIR to all concerned?
@@ -1400,7 +1409,8 @@ src="https://res.cloudinary.com/deo07tbou/image/upload/dpr_auto,c_limit,h_800,f_
 </ul>
 <p>We loved the Pilot. I preferred the boxy styling of the pre 2013 models while the newst 2016 model had some impressive safety features. Unfortunately, the older generation had pretty bad <a href="http://safety.trw.com/whats-a-small-overlap-frontal-crash-test/1007/">small-overlap crash</a> <a href="https://youtu.be/8SPBd108Sfc?t=33">results</a>. As for the new models, well, it was out of our budget.</p>
 <blockquote>
-<p>We've come a long way, financially, but new cars are still out of our reach for now. Which isn't a bad thing, honestly. Used cars, when properly sourced, can be a better purchase per dollar. Used cars also help educed carbon footprint and all kinds of other neat &quot;green&quot; stuff.</p></blockquote>
+<p>We've come a long way, financially, but new cars are still out of our reach for now. Which isn't a bad thing, honestly. Used cars, when properly sourced, can be a better purchase per dollar. Used cars also help educed carbon footprint and all kinds of other neat &quot;green&quot; stuff.</p>
+</blockquote>
 <p>Anyway, The Volvo XC90 is a great car. When it comes to the safety of my family, I knew the XC90 was the best fit. Unfortunately, used versions are <em>very</em> difficult to find.</p>
 <p>The Nissan Pathfinder. I was a little miffed that Nissan went the route of the crossover. The Pathfinder used to be this bad ass thing of a car. Now, it had succumbed to peer pressure; it cut off its mullet and put on some khakis and polo. But, it was ok... because, in a sense, so had I.</p>
 <p>I once owned a 300ZX, which was also a wonderful car. But, along with my Golf, those days are gone. I need a safe family car. It is part of loving someone else more than yourself; you do more for them than for yourself. And that's ok because you love the crap outta them anyway.</p>
