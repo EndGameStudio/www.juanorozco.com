@@ -1,7 +1,7 @@
 baseURL = "https://www.juanorozco.com"
 
 title = "Juan Orozco"
-languageCode = "en-us"
+locale = "en-us"
 defaultContentLanguage = "en-us"
 
 theme = "axiom-2"
@@ -157,4 +157,4 @@ weight = 2
 [languages]
 [languages."en-us"]
 weight = 1
-languageName = "US English"
+label = "US English"
